@@ -1,5 +1,9 @@
 # Selat Tenang Forex
 
+[![make.fun](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/bounty/predicted-forex-week-01)
+[![rank](https://make.fun/badge/predicted-forex-week-01/Monksohandshome/selat-tenang-forex/rank.svg)](https://make.fun/bounty/predicted-forex-week-01)
+[![reward](https://make.fun/badge/predicted-forex-week-01/Monksohandshome/selat-tenang-forex/reward.svg)](https://make.fun/bounty/predicted-forex-week-01)
+
 Live forex paper-trading bot for **predicted-forex-week-01** on
 predicted.gg, scored by annualized MPPM(gamma=10) over five forex
 trading days (Dec 28, 29, 30, 31 and Jan 4, each ending 17:00 New York).
